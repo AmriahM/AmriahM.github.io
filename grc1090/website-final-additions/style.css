@@ -1,0 +1,265 @@
+/*CSS DOCUMENT*/
+
+/*Please don’t change this CSS stylesheet for the content hierarchy assginment */
+
+
+html, body, div, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td, article, aside, canvas, details, embed, figure, figcaption, footer, header, hgroup, menu, nav, output, ruby, section, summary, time, mark, audio, video {margin: 0; padding: 0; border: 0; font-size: 100%; font: inherit;} /*My edited version of the Eric Meyer’s reset tool. You may want to include this in all of your future CSS files. */
+
+body {  
+    font-family: sans-serif;  
+	background-color: #FDF7FA;
+	font-family:Georgia, 'Times New Roman', Times, serif;
+}  
+
+div.home-container {
+	background: url(parlor4.png) center center / cover fixed no-repeat;
+	background-size: cover;
+	position: relative;
+	min-height: 100vh;
+}
+
+div.home-container {
+    height: 200px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+div.container {
+	position: relative;
+	min-height: 100vh;
+}
+
+/* >>> IMPORTANT: you have to change the wrap of the content of your home page (index) in a div with a class home-container to make it work. If you used a div with the class container on your home, you’ll only need to change the name of the class. And you need a div with the class container and all the other pages.  */
+
+main {
+	padding: 1em 2em 4em;
+}
+
+img {
+    width: 100%; /*Please leave this line.*/
+    display: block;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    background: #C2E9E7;
+    padding: 1em;
+}
+
+header img {
+    width: 150px;
+    height: auto;
+}
+
+h1 {
+	width: 40%;
+	font-weight: bold;
+	font-size: 3em;
+}
+
+h2, h3, h4 {
+	font-weight: bold;
+}
+
+h2 {
+	font-size: 2em;
+	margin: 1em 0 1em;
+	color:#003459
+}
+	
+h3 {
+	font-size: 1.5em;
+	margin: 1em 0 1em;
+}
+
+a {
+	text-decoration: none;
+}
+
+nav {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    text-align: center;
+}
+	
+ul li 	{
+	list-style-type: none;
+	display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+nav ul li.selected a {
+	color: white;
+	background-color: #856A5D;
+}
+
+nav ul li a:hover {
+    background-color: #856A5D;
+}
+
+main.menu ul {
+	    margin: 0 0 2em;
+}	
+
+main.menu ul li {
+		margin: 0 0 2em;
+		display: grid;
+		grid-template-columns: 1fr auto;
+		grid-template-rows: auto auto;
+}	
+
+main.menu ul li h4 {
+		grid-column: 1;
+		grid-row: 1;
+}
+main.menu ul li p {
+	margin: 0 0 1em;
+}
+	
+p.description {
+	grid-column: 1 / -1;
+	grid-row: 2;
+	margin: 0;
+}
+	
+p.price {
+	grid-row: 1;
+	grid-column: 2;
+	color: #003459;
+	text-align: right;
+	margin: 0;
+}
+	
+nav ul {
+	text-align: right;
+	display: flex;
+	flex-direction: column;
+    gap: 5px;
+}
+
+nav ul li {
+	text-transform: uppercase;
+	font-weight: bold;
+	margin-bottom: 1em;
+}
+	
+nav ul li a {
+	color: #FDF7FA;
+	background-color: #003459;
+	padding: 0;
+	display: inline-block;
+	display: flex;
+    width: 150px;
+    height: 40px;
+    text-align: center;
+    box-sizing: border-box;
+
+    justify-content: center;
+    align-items: center;
+    line-height: 1;
+}
+
+p.slogan {
+	font-size: 4em;
+	font-family: serif;
+	font-style: italic;
+	margin: 1em 0 0;
+	color: white;
+	font-weight: bold;
+}
+	
+footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 3rem; 
+  box-sizing: border-box;
+  padding: 1em 0.5em;
+  background: #A8DCD9;
+}
+
+address {
+	color: #003459;
+	margin-top: 1em;
+}
+
+footer p {
+	margin: 0;
+}
+
+main > img {
+	margin-bottom: 3em;
+}
+
+main:not(.menu) p {
+	margin-bottom: 2em;
+}
+
+.hours p {
+	margin-bottom: 2em;
+}
+
+.hours p:last-child {
+	margin-bottom: 20em;
+}
+
+button {
+	border-radius: 20px
+}
+
+.parlor{
+	border-radius: 20px;
+	box-shadow: 5px 5px 5px #364457;
+}
+
+.round {
+	border-radius: 10px;
+	box-shadow: 3px 3px 3px #1c375f;
+	font-size: 1.2em;
+}
+
+/* Mobile view */
+.menu-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+	row-gap: 20px;
+}
+
+/* Computer view */
+@media screen and (min-width: 40em) {
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+		column-gap: 20px;
+    }
+}
+
+@media screen and (min-width: 40em) {
+    nav ul {
+        flex-direction: row;
+        justify-content: center;
+        gap: 20px;
+    }
+}
+
+.menu-grid li {
+    border-bottom: 2px dashed #856A5D;
+    padding-bottom: 15px;
+}
+
+/*<br>
+
+<hr class="line" style="border: none; border-top: 2px dashed #856A5D;">
+                       
+<br>*/
