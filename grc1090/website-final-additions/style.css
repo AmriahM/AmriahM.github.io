@@ -1,0 +1,336 @@
+/*CSS DOCUMENT*/
+
+/*Please don’t change this CSS stylesheet for the content hierarchy assginment */
+
+
+html, body, div, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td, article, aside, canvas, details, embed, figure, figcaption, footer, header, hgroup, menu, nav, output, ruby, section, summary, time, mark, audio, video {margin: 0; padding: 0; border: 0; font-size: 100%; font: inherit;} /*My edited version of the Eric Meyer’s reset tool. You may want to include this in all of your future CSS files. */
+
+body {
+	background-color: #FDF7FA;
+	font-family: Georgia, 'Times New Roman', Times serif;
+	line-height: 1.5;
+}  
+
+div.home-container {
+	background: url(parlor4.png) center center / cover fixed no-repeat;
+	background-size: cover;
+	position: relative;
+	min-height: 100vh;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+div.container {
+	position: relative;
+	min-height: 100vh;
+}
+
+main {
+	padding: 1em 2em 4em;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    background: #C2E9E7;
+    padding: 1em;
+}
+
+header img {
+    width: 150px;
+    height: auto;
+}
+
+h1 {
+	width: 40%;
+	font-weight: bold;
+	font-size: 3em;
+}
+
+h2, h3, h4 {
+	font-weight: bold;
+}
+
+h2 {
+	font-size: 2em;
+	margin: 1em 0 1em;
+	color:#003459
+}
+	
+h3 {
+	font-size: 1.5em;
+	margin: 1em 0 1em;
+}
+
+a {
+	text-decoration: none;
+}
+
+nav {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    text-align: right;
+}
+	
+ul li 	{
+	list-style-type: none;
+	display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+nav ul li.selected a {
+	color: white;
+	background-color: #856A5D;
+}
+
+nav ul li a:hover {
+    background-color: #856A5D;
+}
+
+main.menu ul {
+	    margin: 0 0 2em;
+}	
+
+main.menu ul li {
+		margin: 0 0 2em;
+		display: grid;
+		grid-template-columns: 1fr auto;
+		grid-template-rows: auto auto;
+}	
+
+main.menu ul li h4 {
+		grid-column: 1;
+		grid-row: 1;
+}
+main.menu ul li p {
+	margin: 0 0 1em;
+}
+	
+p.price {
+	grid-row: 1;
+	grid-column: 2;
+	color: #003459;
+	text-align: right;
+	margin: 0;
+}
+
+p.description {
+	padding-top: 32px;
+	text-align: center;
+}
+
+nav ul li {
+	text-transform: uppercase;
+	font-weight: bold;
+	margin-bottom: 1em;
+}
+	
+nav ul li a {
+	color: #FDF7FA;
+	background-color: #003459;
+	display: flex;
+    width: 150px;
+    height: 40px;
+    text-align: center;
+    box-sizing: border-box;
+
+    justify-content: center;
+    align-items: center;
+    line-height: 1;
+}
+
+p.slogan {
+	font-size: 4em;
+	font-family: serif;
+	font-style: italic;
+	margin: 1em 0 0;
+	color: white;
+	font-weight: bold;
+}
+	
+.main-footer {
+  position: static;
+  width: 100%;
+  height: auto;
+  box-sizing: border-box;
+  padding: 1em 0.5em;
+  display: block;
+  background: #A8DCD9;
+}
+
+address {
+	margin-top: 1em;
+}
+.contact {
+	color: #ffffff
+}
+
+.main-footer p {
+	margin: 0;
+}
+
+main > img {
+	margin-bottom: 3em;
+}
+
+main:not(.menu) p {
+	margin-bottom: 2em;
+}
+
+.hours p {
+	margin-bottom: 2em;
+}
+
+.hours p:last-child {
+	margin-bottom: 20em;
+}
+
+button {
+	border-radius: 20px
+}
+
+.parlor{
+	border-radius: 20px;
+	box-shadow: 5px 5px 5px #364457;
+}
+
+.round {
+	border-radius: 10px;
+	box-shadow: 3px 3px 3px #1c375f;
+	font-size: 1.2em;
+}
+
+/* Mobile view */
+.menu-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+	row-gap: 20px;
+}
+
+/* Computer view */
+@media screen and (min-width: 40em) {
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+		column-gap: 20px;
+    }
+}
+
+@media screen and (min-width: 40em) {
+    nav ul {
+        flex-direction: row;
+        justify-content: center;
+        gap: 20px;
+    }
+}
+
+@media screen and (max-width: 39.99em) {
+    .cards {
+        grid-template-columns: 300px;
+    }
+
+    .cards > .card-link:last-child {
+        grid-column: 1;
+    }
+}
+
+.menu-grid li {
+    border-bottom: 2px dashed #856A5D;
+}
+
+.cardphoto img {
+    max-width: 100%;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+	align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+	width: 100%;
+    box-sizing: border-box;
+}
+
+.card {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    width: 300px;
+    min-height: 450px;
+    box-sizing: border-box;
+    border-radius: 0.5rem;
+    border: 1px solid #1c375f;
+    box-shadow: 0 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: relative;
+    top: 0;
+}
+
+.card:hover {
+    transition: all 0.1s ease-in;
+    top: -2px;
+    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.2);
+}
+
+.cardphoto {
+    max-height: 250px;
+    overflow: hidden;
+}
+
+.cardarticle {
+    padding: 2.5rem;
+    flex-grow: 1;
+}
+
+.cardh3 {
+    font-size: 2rem;
+    margin: 0;
+    color: #1c375f;
+}
+
+.card p {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: rgb(141, 141, 141);
+}
+
+.card footer {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #1c375f;
+    text-transform: uppercase;
+    margin: 0;
+    text-align: center;
+}
+
+.cardfooter {
+    background-color: #A8DCD9;
+    padding: 1em;
+}
+
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+}
+
+.contact-info {
+    text-align: center;
+    margin-top: 1em;
+}
