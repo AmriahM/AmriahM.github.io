@@ -115,6 +115,8 @@ p {
     border-radius: 15px;
     text-align: center;
     width: 60%;
+	height: 35em;
+    overflow-y: auto;
 }
 
 .alternative {
@@ -127,7 +129,6 @@ p {
     text-align: center;
 	text-transform: uppercase;
 	font-weight: bold;
-	margin: 2em;
 }
 
 .alternative:hover {
